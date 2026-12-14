@@ -1,0 +1,13 @@
+# Netlify build configuration for CampusPulse (Next.js App Router + Netlify Database).
+#
+# Netlify Database automatically detects and applies SQL migrations committed in
+# `netlify/database/migrations/` immediately before publishing production deploys
+# and deploy previews. Do NOT add `drizzle-kit push` or `drizzle-kit migrate` to
+# the build command.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
